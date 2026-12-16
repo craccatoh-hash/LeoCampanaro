@@ -1105,3 +1105,36 @@ body {
 }
 
 #icon-low, #icon-high { display: none; }
+
+/* ── Badge ruoli ── */
+.xp-badge {
+    --c: 156, 163, 175;
+    font-size: 10px;
+    padding: 5px 10px 5px 8px;
+    border-radius: 6px;
+    gap: 6px;
+    color: rgb(var(--c));
+    background: linear-gradient(135deg, rgba(var(--c), 0.24), rgba(var(--c), 0.06));
+    border: 1px solid rgba(var(--c), 0.45);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 10px rgba(var(--c), 0.12);
+}
+.xp-badge svg { width: 12px; height: 12px; flex-shrink: 0; filter: drop-shadow(0 0 4px rgba(var(--c), 0.8)); }
+.badge-owner   { --c: 255, 209, 71; }
+.badge-admin   { --c: 255, 107, 122; }
+.badge-manager { --c: 255, 146, 76; }
+.badge-gestore { --c: 250, 204, 21; }
+.badge-mod     { --c: 196, 141, 255; }
+.badge-helper  { --c: 96, 181, 255; }
+.badge-dev     { --c: 52, 224, 208; }
+.badge-ss      { --c: 74, 222, 128; }
+.badge-staff   { --c: 226, 232, 240; }
+.badge-owner, .badge-admin, .badge-manager, .badge-gestore, .badge-mod,
+.badge-helper, .badge-dev, .badge-ss, .badge-staff {
+    background-color: transparent;
+    border-color: rgba(var(--c), 0.45);
+    color: rgb(var(--c));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 10px rgba(var(--c), 0.12);
+}
+.badge-owner { border-color: rgba(var(--c), 0.8); box-shadow: 0 0 14px rgba(var(--c), 0.35); }
+
+img.xp-col-icon { width: 20px; height: 20px; image-rendering: pixelated; }

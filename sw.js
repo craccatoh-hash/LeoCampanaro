@@ -1,4 +1,4 @@
-const CACHE_NAME = 'craccatoh-v3';
+const CACHE_NAME = 'craccatoh-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const ASSETS = [
   './script.js',
   './manifest.json',
   './assets/avatar.gif',
-  './assets/icon-192.png'
+  './assets/icon-192.png',
+  './assets/mc-icon.svg'
 ];
 
 // Install Service Worker

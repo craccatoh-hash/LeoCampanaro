@@ -26,6 +26,15 @@
     <svg class="sprite" aria-hidden="true">
         <symbol id="i-discord" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol>
         <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="r-crown" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
+    <symbol id="r-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></symbol>
+    <symbol id="r-diamond" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9z"/></symbol>
+    <symbol id="r-sliders" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h9v2H3zm13 0h5v2h-5zm-3-2h2v6h-2zM3 11h4v2H3zm8 0h10v2H11zM8 9h2v6H8zM3 17h11v2H3zm15 0h3v2h-3zm-3-2h2v6h-2z"/></symbol>
+    <symbol id="r-shield" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/></symbol>
+    <symbol id="r-help" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.500 5h3v3.500H17v3h-3.500V17h-3v-3.500H7v-3h3.500z" fill-rule="evenodd"/></symbol>
+    <symbol id="r-code" viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l-6 6 6 6 1.700-1.700L6.400 12l4.300-4.300zm6 0l-1.700 1.700 4.300 4.300-4.300 4.300L15 18l6-6z"/></symbol>
+    <symbol id="r-check" viewBox="0 0 24 24" fill="currentColor"><path d="M9 17l-5-5 2-2 3 3 9-9 2 2z"/></symbol>
+    <symbol id="r-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21C5 15 2 12 2 8a5 5 0 0110-2 5 5 0 0110 2c0 4-3 7-10 13z"/></symbol>
     </svg>
 
     <!-- ── Splash Screen (Dripping Blood Entrance) ── -->
@@ -184,11 +193,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">LightMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Co-Owner</span>
+                            <span class="xp-badge badge-owner"><svg aria-hidden="true"><use href="#r-crown"/></svg>Co-Owner</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
@@ -198,13 +207,13 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">RedisMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-head-ss">💼 Manager</span>
-                            <span class="xp-badge badge-admin">👑 Sr.Admin</span>
-                            <span class="xp-badge badge-head-ss">💼 Head Pluginner</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>Manager</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Staff</span>
+                            <span class="xp-badge badge-dev"><svg aria-hidden="true"><use href="#r-code"/></svg>Head Pluginner</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/1i3mLyN" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova RedisMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -214,12 +223,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">CoralMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore BoxPvP</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore BoxPvP</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
@@ -229,12 +238,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">PhaseMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Sr.Admin</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Modalità</span>
+                            <span class="xp-badge badge-admin"><svg aria-hidden="true"><use href="#r-bolt"/></svg>Sr.Admin</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Modalità</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/5qYToj9" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova PhaseMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -244,12 +253,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">MedoraMc</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Sr.Admin</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Modalità</span>
+                            <span class="xp-badge badge-admin"><svg aria-hidden="true"><use href="#r-bolt"/></svg>Sr.Admin</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Modalità</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/SQiotzm" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova MedoraMc"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -259,12 +268,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">EverCraft</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Admin Globale</span>
-                            <span class="xp-badge badge-head-ss">💼 Staff Manager</span>
+                            <span class="xp-badge badge-admin"><svg aria-hidden="true"><use href="#r-bolt"/></svg>Admin Globale</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>Staff Manager</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/a/Ao6Ma6H" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova EverCraft"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -274,12 +283,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">FenixMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-head-ss">💼 HeadStaff Team</span>
-                            <span class="xp-badge badge-head-ss">💼 Staff Manager</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>HeadStaff Team</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>Staff Manager</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/TFBOFnI" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova FenixMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -289,13 +298,13 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">NeptuneMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Admin</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Staff</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Modalità</span>
+                            <span class="xp-badge badge-admin"><svg aria-hidden="true"><use href="#r-bolt"/></svg>Admin</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Staff</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Modalità</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
@@ -305,12 +314,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">StoryRpg</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-mod">🛡️ Sr.Mod</span>
-                            <span class="xp-badge badge-head-ss">💼 Staff Manager</span>
+                            <span class="xp-badge badge-mod"><svg aria-hidden="true"><use href="#r-shield"/></svg>Sr.Mod</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>Staff Manager</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
@@ -320,13 +329,13 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">MatrixMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-mod">🛡️ Sr.Mod</span>
-                            <span class="xp-badge badge-head-ss">💼 Staff Manager</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Modalità</span>
+                            <span class="xp-badge badge-mod"><svg aria-hidden="true"><use href="#r-shield"/></svg>Sr.Mod</span>
+                            <span class="xp-badge badge-manager"><svg aria-hidden="true"><use href="#r-diamond"/></svg>Staff Manager</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Modalità</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/oCsXW4M" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova MatrixMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -336,11 +345,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">ViperNetwork</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-staff">🤝 Pluginner</span>
+                            <span class="xp-badge badge-dev"><svg aria-hidden="true"><use href="#r-code"/></svg>Pluginner</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/8M7F7FY" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova ViperNetwork"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -350,12 +359,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">BlitzMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-mod">🛡️ Mod+</span>
-                            <span class="xp-badge badge-head-ss">💼 Roll Verified</span>
+                            <span class="xp-badge badge-mod"><svg aria-hidden="true"><use href="#r-shield"/></svg>Mod+</span>
+                            <span class="xp-badge badge-ss"><svg aria-hidden="true"><use href="#r-check"/></svg>Roll Verified</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/uKAIYVz" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova BlitzMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -365,12 +374,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">NeverCraft</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-mod">🛡️ Mod</span>
-                            <span class="xp-badge badge-ss">★ Roll Verified</span>
+                            <span class="xp-badge badge-mod"><svg aria-hidden="true"><use href="#r-shield"/></svg>Mod</span>
+                            <span class="xp-badge badge-ss"><svg aria-hidden="true"><use href="#r-check"/></svg>Roll Verified</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
@@ -380,11 +389,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">Lyzard</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-mod">🛡️ Trial Mod</span>
+                            <span class="xp-badge badge-mod"><svg aria-hidden="true"><use href="#r-shield"/></svg>Trial Mod</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/hUv2JHV" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova Lyzard"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -394,12 +403,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">GionnyCraft</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
-                            <span class="xp-badge badge-ss">★ SS Verified</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
+                            <span class="xp-badge badge-ss"><svg aria-hidden="true"><use href="#r-check"/></svg>SS Verified</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/6WeBpuP" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova GionnyCraft"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -409,11 +418,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">OmegaMc</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/3C3Tfi1" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova OmegaMc"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -423,11 +432,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">RexCraft</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/HvdIVuJ" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova RexCraft"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -437,12 +446,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">AtlasMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
-                            <span class="xp-badge badge-ss">★ Log Verified</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
+                            <span class="xp-badge badge-ss"><svg aria-hidden="true"><use href="#r-check"/></svg>Log Verified</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/jDXVbHP" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova AtlasMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -452,11 +461,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">Palladiums</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/xMh5nWW" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova Palladiums"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -466,12 +475,12 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">EasyMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
-                            <span class="xp-badge badge-ss">★ Log Verified</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
+                            <span class="xp-badge badge-ss"><svg aria-hidden="true"><use href="#r-check"/></svg>Log Verified</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/BbQSSTJ" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova EasyMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -481,11 +490,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">WarAccademy</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-staff">🤝 Supporter</span>
+                            <span class="xp-badge badge-staff"><svg aria-hidden="true"><use href="#r-heart"/></svg>Supporter</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/IlhTAhF" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova WarAccademy"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -495,11 +504,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">IslandMC</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ T.Helper</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>T.Helper</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/WdF2LK9" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova IslandMC"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -509,11 +518,11 @@
                     <div class="xp-row">
                         <div class="xp-row-glow"></div>
                         <div class="xp-col-info">
-                            <svg class="xp-col-icon" aria-hidden="true"><use href="#i-discord"/></svg>
+                            <img class="xp-col-icon" src="assets/mc-icon.svg" alt="" width="20" height="20">
                             <span class="xp-col-name">LegendCraft</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-helper">⚙️ Helper</span>
+                            <span class="xp-badge badge-helper"><svg aria-hidden="true"><use href="#r-help"/></svg>Helper</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/XYs40Jc" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova LegendCraft"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -537,8 +546,8 @@
                             <span class="xp-col-name">ElysianTierlist</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Owner</span>
-                            <span class="xp-badge badge-head-ss">🤖 Lead Dev</span>
+                            <span class="xp-badge badge-owner"><svg aria-hidden="true"><use href="#r-crown"/></svg>Owner</span>
+                            <span class="xp-badge badge-dev"><svg aria-hidden="true"><use href="#r-code"/></svg>Lead Dev</span>
                         </div>
                         <div class="xp-col-action">
                             <a href="https://imgur.com/a/s0d9K4w" target="_blank" rel="noopener noreferrer" class="proof-action-btn" aria-label="Prova ElysianTierlist"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></a>
@@ -552,8 +561,8 @@
                             <span class="xp-col-name">Blitz Gang</span>
                         </div>
                         <div class="xp-col-badges">
-                            <span class="xp-badge badge-admin">👑 Sr.Admin</span>
-                            <span class="xp-badge badge-head-ss">💼 Gestore Gang</span>
+                            <span class="xp-badge badge-admin"><svg aria-hidden="true"><use href="#r-bolt"/></svg>Sr.Admin</span>
+                            <span class="xp-badge badge-gestore"><svg aria-hidden="true"><use href="#r-sliders"/></svg>Gestore Gang</span>
                         </div>
                         <div class="xp-col-action">
                             <button type="button" class="proof-action-btn disabled" disabled aria-label="Nessuna prova disponibile"><svg class="proof-icon" aria-hidden="true"><use href="#i-eye"/></svg><span>PROOF</span></button>
