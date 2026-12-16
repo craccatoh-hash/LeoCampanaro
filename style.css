@@ -1137,4 +1137,4 @@ body {
 }
 .badge-owner { border-color: rgba(var(--c), 0.8); box-shadow: 0 0 14px rgba(var(--c), 0.35); }
 
-img.xp-col-icon { width: 20px; height: 20px; image-rendering: pixelated; }
+img.xp-col-icon { width: 18px; height: 18px; }
